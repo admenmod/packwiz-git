@@ -1,0 +1,46 @@
+{
+	"name": "packwiz-git",
+	"type": "module",
+	"version": "0.0.0",
+	"description": "Refresh packwiz index.toml and pack.toml hashes directly from Git staged files.",
+	"author": "admenmod <admenmod@gmail.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/admenmod/packwiz-git#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/admenmod/packwiz-git.git"
+	},
+	"bugs": {
+		"url": "https://github.com/admenmod/packwiz-git/issues"
+	},
+	"scripts": {
+		"build": "tsdown --clean",
+		"lint": "eslint . --fix --cache",
+		"typecheck": "tsc --noEmit"
+	},
+	"keywords": [
+		"typescript",
+		"cli",
+		"packwiz",
+		"git",
+		"minecraft",
+		"modpack"
+	],
+	"devDependencies": {
+		"@stylistic/eslint-plugin": "^6.1.1",
+		"@types/node": "^26.6.12",
+		"eslint": "^10.17.0",
+		"ignore": "^7.0.18",
+		"jiti": "^2.7.0",
+		"smol-toml": "^1.9.1",
+		"tsdown": "^0.21.10",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.77.0"
+	},
+	"files": [
+		"./dist/"
+	],
+	"bin": {
+		"packwiz-git": "./dist/cli.js"
+	}
+}
